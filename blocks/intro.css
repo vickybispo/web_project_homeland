@@ -1,0 +1,57 @@
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  width: 100%;
+  max-width: 984px;
+  margin: 92px auto 0;
+
+}
+.intro__title {
+  font-family: "Inter", sans-serif;
+  font-weight: 900;
+  font-size: 54px;
+  line-height: 1.2;
+  color: #ffffff;
+  align-self: flex-start;
+  margin-top: 0;
+  max-width: 830px;
+}
+
+.intro__block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.intro__quote {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.5;
+  color: #ffffff;
+  width: 100%;
+  margin-bottom: 10px;
+
+}
+
+.intro__author {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  font-style: normal;
+  line-height: 1.5;
+  color: #ffffff;
+  align-self: flex-end;
+
+}
+
+.intro__text {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #ffffff;
+  max-width: 720px;
+}
