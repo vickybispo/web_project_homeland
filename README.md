@@ -12,4 +12,4 @@ Como melhorias futuras, pretendo adicionar mais interatividade ao site (por exem
 
 #### LINK DO PROJETO
 
-Acesse o projeto publicado aqui: 
+Acesse o projeto publicado aqui: https://vickybispo.github.io/web_project_homeland/
