@@ -55,3 +55,28 @@
   color: #ffffff;
   max-width: 720px;
 }
+
+@media screen and (max-width: 1024px) {
+
+  .intro__quote {
+    width: 100%;
+    padding: 24px;
+    text-indent: 10px;
+}
+ .intro__title {
+   width: 100%;
+   padding: 24px;
+  text-indent: 10px;
+ }
+ .intro__text {
+   width: 100%;
+   padding: 24px;
+  text-indent: 10px;
+ }
+  }
+
+@media screen and (max-width: 544px) {
+  .intro__author {
+    width: 100%;
+  }
+}

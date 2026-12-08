@@ -12,33 +12,3 @@
 
 @import url("../blocks/footer.css");
 
-@media screen and (max-width: 1024px) {
-  .header__lead {
-    max-width: 1024px;
-  }
-  .lead__image {
-    max-width: 100%;
-    height: auto;
-  }
-  .intro__quote {
-    width: 100%;
-    padding: 24px;
-    text-indent: 10px;
-}
- .intro__title {
-   width: 100%;
-   padding: 24px;
-  text-indent: 10px;
- }
- .intro__text {
-   width: 100%;
-   padding: 24px;
-  text-indent: 10px;
- }
-  }
-
-@media screen and (max-width: 544px) {
-  .intro__author {
-    width: 100%;
-  }
-}
