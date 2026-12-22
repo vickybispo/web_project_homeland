@@ -1,0 +1,132 @@
+.places {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #2A2C2F;
+}
+.places__list {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  grid-gap: 20px;
+  padding: 10px;
+  justify-content: center;
+  list-style-type: none;
+  padding-right: 148px;
+  justify-content: center;
+}
+.places__item {
+  font-family: "Inter", Arial, sans-serif;
+  color:#FFFFFF;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-areas:
+  "title artist"
+  "image text1"
+  "image text2"
+  "button button";
+  row-gap:25px;
+  column-gap: 28px;
+  justify-self: end;
+  align-self: end;
+}
+
+.places__item:nth-child(3) { grid-template-areas:
+  "title artist"
+  "image text1"
+  "image text2"
+  "image text3"
+  "button button";
+}
+
+.places__paragraph:nth-child(4) {
+  grid-area: text1;
+}
+
+.places__paragraph:nth-child(5) {
+  grid-area: text2;
+}
+
+.places__paragraph:nth-child(6) {
+  grid-area: button;
+}
+.places__item:nth-child(3) .places__paragraph:nth-child(6) {
+  grid-area: text3;
+
+}
+
+.places__button {
+  background: linear-gradient(90deg, #0278FE 0%, #003A7B 99.98%);
+  box-shadow: 5px 5px 10px 0px #00000040;
+  opacity: 1;
+  border-radius: 4px;
+  padding: 13px 20px;
+  gap: 10px;
+  color: #FFFFFF;
+  justify-self: start;
+  border: none;
+  outline: none;
+  margin-top: 15px;
+  transition: 0.3s;
+  backface-visibility: hidden;
+  will-change: transform;
+  grid-area: button;
+}
+
+.places__button:hover {
+  transform: scale(1.05);
+
+}
+
+.places__title {
+   font-size: 72px;
+   font-weight: 900;
+   line-height: 76px;
+   grid-area: title;
+   align-self: end;
+   margin-top: 92px;
+}
+
+.places__image {
+  grid-area: image;
+  width: 460px;
+  height: 460px;
+  align-self: start;
+  object-fit: cover;
+  box-shadow:10px 10px 25px 0px #00000080;
+}
+
+.places__website {
+  grid-area: artist;
+  align-self: end;
+  justify-self: start;
+  display: flex;
+  flex-direction: column;
+
+}
+.places__url-heading {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 100%;
+  text-transform: uppercase;
+  color: #AAAAAA;
+}
+
+.places__url-heading + .places__artist {
+  margin-top: 8px;
+}
+.places__artist {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 22px;
+}
+
+.places__paragraph {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 163%;
+}
+.places__item:nth-child(3) .places__button {
+   grid-area: button;
+  justify-self: start;
+  align-self: start;
+  margin-top: -25px;
+}
