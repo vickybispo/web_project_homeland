@@ -131,63 +131,92 @@
 }
 
 @media screen and (max-width: 768px) {
-   .places {
-  margin: 0 auto;
-  background-color: #2A2C2F;
-}
 
-.places__list {
-  display: grid;
-  grid-template-columns: repeat(1, 1fr);
-  grid-gap: 10px;
-  padding: 5px;
-  justify-content: center;
-  list-style-type: none;
-  padding-right: 24px;
-  justify-content: center;
-}
+  .places {
+    margin: 0 auto;
+    background-color: #2A2C2F;
+  }
 
-.places__title {
-  font-weight: 900;
-  font-size: 42px;
-  line-height: 46px;
-  align-self: end;
-}
-.places__image {
-  width: 340px;
-  height: 340px;
-  align-self: start;
-  object-fit: cover;
-  box-shadow: 10px 10px 25px 0px #00000080;
-}
-.places__url-heading {
-  font-weight: 400;
-  font-size: 12px;
-  line-height: 100%;
-  text-transform: uppercase;
-}
-.places__artist {
-  font-weight: 400;
-  font-size: 18px;
-  line-height: 22px;
-}
-.places__paragraph {
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 163%;
-}
-.places__button {
-  opacity: 1;
-  border-radius: 4px;
-  padding: 13px 20px;
-  gap: 10px;
-  margin-top: 15px;
-  transition: 0.3s;
-  backface-visibility: hidden;
-  will-change: transform;
-}
-.places__button:hover {
-  transform: scale(1.05);
-}
+  .places__list {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-gap: 10px;
+    padding: 5px;
+    padding-right: 24px;
+    justify-content: center;
+    list-style-type: none;
+  }
 
+  .places__item {
+    grid-template-columns: 1fr 2fr;
+    grid-template-areas:
+      "title artist"
+      "image text1"
+      "image text2"
+      "button text2";
+    row-gap: 25px;
+    column-gap: 28px;
+  }
+
+  /* Terceiro card */
+  .places__item:nth-child(3) {
+    grid-template-areas:
+      "title artist"
+      "image text1"
+      "image text2"
+      "button text3";
+  }
+
+  .places__title {
+    font-weight: 900;
+    font-size: 42px;
+    line-height: 46px;
+    align-self: end;
+  }
+
+  .places__image {
+    width: 340px;
+    height: 340px;
+    align-self: start;
+    object-fit: cover;
+    box-shadow: 10px 10px 25px 0px #00000080;
+  }
+
+  .places__url-heading {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    text-transform: uppercase;
+  }
+
+  .places__artist {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  .places__paragraph {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 163%;
+    margin: 0;
+  }
+
+  .places__button {
+    grid-area: button;
+    justify-self: start;
+    align-self: start;
+    margin-top: 0;
+  }
+
+  .places__button:hover {
+    transform: scale(1.05);
+  }
+}
+@media screen and (max-width: 320px) {
+  .places {
+    margin: 0 auto;
+    background-color: #2A2C2F;
+  }
+  
 }
