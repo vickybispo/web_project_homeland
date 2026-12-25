@@ -213,10 +213,102 @@
     transform: scale(1.05);
   }
 }
+
 @media screen and (max-width: 320px) {
+  * {
+    box-sizing: border-box;
+  }
+
   .places {
     margin: 0 auto;
     background-color: #2A2C2F;
   }
-  
+
+  .places__list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 5px 14px 5px 5px;
+    justify-content: center;
+    list-style: none;
+  }
+
+  .places__item {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "title"
+      "artist"
+      "image"
+      "text1"
+      "text2"
+      "button";
+    gap: 25px 28px;
+    min-width: 0;
+  }
+
+  /* Terceiro card */
+  .places__item:nth-child(3) {
+    grid-template-areas:
+      "title"
+      "artist"
+      "image"
+      "text1"
+      "text2"
+      "text3"
+      "button";
+  }
+
+  .places__item:nth-child(3) .places__button {
+  margin-top: 25px;
+}
+
+  .places__title {
+    font-weight: 900;
+    font-size: 32px;
+    line-height: 35px;
+    text-align: left;
+    min-width: 0;
+   overflow-wrap: break-word;
+
+  }
+
+  .places__image {
+    max-width: 100%;
+    height: 320px;
+    object-fit: cover;
+    box-shadow: 10px 10px 25px #00000080;
+  }
+
+  .places__url-heading {
+    font-size: 12px;
+    text-transform: uppercase;
+  }
+
+  .places__artist {
+    font-size: 18px;
+    line-height: 22px;
+    min-width: 0;
+    width: 100%;
+   white-space: normal;
+   overflow-wrap: break-word;
+  }
+
+  .places__paragraph {
+     font-size: 16px;
+     line-height: 163%;
+     margin: 0;
+    padding: 0 16px;
+     min-width: 0;
+     overflow-wrap: break-word;
+  }
+
+  .places__button {
+    grid-area: button;
+    justify-self: center;
+     padding: 0 16px;
+  }
+
+  .places__button:hover {
+    transform: scale(1.05);
+  }
 }
