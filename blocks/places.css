@@ -234,8 +234,6 @@
     gap: 25px 28px;
     min-width: 0;
   }
-
-
   .places__item:nth-child(3) {
     grid-template-areas:
       "title"
@@ -248,7 +246,8 @@
   }
 
   .places__item:nth-child(3) .places__button {
-  margin-top: 25px;
+     margin-top: 25px;
+     justify-self: center;
 }
 
   .places__title {
@@ -258,24 +257,26 @@
     text-align: left;
     min-width: 0;
    overflow-wrap: break-word;
-
+   margin-left: 16px;
   }
 
   .places__image {
-    max-width: 100%;
-    height: 320px;
+    width: 100%;
     object-fit: cover;
+    justify-self: center;
     box-shadow: 10px 10px 25px #00000080;
   }
 
   .places__url-heading {
     font-size: 12px;
     text-transform: uppercase;
+    margin-left: 16px;
   }
 
   .places__artist {
     font-size: 18px;
     line-height: 22px;
+    margin-left: 16px;
     min-width: 0;
     width: 100%;
    white-space: normal;
@@ -290,6 +291,7 @@
   font-weight: 400;
   font-size: 16px;
   line-height: 163%;
+  margin-left: 16px;
 }
 
   .places__paragraph {
@@ -304,7 +306,13 @@
   .places__button {
     grid-area: button;
     justify-self: center;
-     padding: 0 16px;
+    padding: 16px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    text-align: center;
+    box-shadow: 5px 5px 10px 0px #00000040;
+
   }
 
   .places__button:hover {
