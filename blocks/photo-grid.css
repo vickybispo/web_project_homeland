@@ -1,8 +1,7 @@
 .photo-grid {
     padding: 10px;
+    margin-top: 92px;
     max-width: 1200px;
-    height: 442px;
-
 }
 
 .photo-grid__list {
@@ -24,10 +23,7 @@
 
 }
 
-@media screen and (max-width: 768px) {
-   .photo-grid {
-    height: auto;
-   }
+@media screen and (max-width: 1024px) {
 
   .photo-grid__list {
     grid-template-columns: repeat(2, 1fr);
@@ -39,10 +35,8 @@
   }
 }
 
-@media screen and (max-width: 320px) {
-    .photo-grid {
-    height: auto;
-   }
+@media screen and (max-width: 544px) {
+
     .photo-grid__list {
     grid-template-columns: repeat(1, 1fr);
     grid-gap: 12px;
